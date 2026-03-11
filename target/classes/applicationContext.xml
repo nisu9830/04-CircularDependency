@@ -1,0 +1,14 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   
+   <bean id = "sb"  class = "in.ashokit.bean.ServiceB">
+      <property  name = "serviceA"    ref = "sa" />
+   </bean>
+  
+   <bean id = "sa"  class = "in.ashokit.bean.ServiceA">
+      <constructor-arg  name = "serviceB"    ref = "sb" />
+   </bean>
+    
+</beans>
